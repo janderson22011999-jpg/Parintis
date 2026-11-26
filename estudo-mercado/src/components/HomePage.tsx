@@ -85,18 +85,21 @@ const OPORTUNIDADES: Oportunidade[] = [
     local: "Santo Antônio do Içá – AM",
     duracao: "30 dias (entrega)",
     dataPublicacao: "04/11/2026",
-    prazo: "11/11/2026",
+    prazo: "26/11/2026",
     prazoHorario: "23h59",
     statusLabelAberto: "Cotações Abertas",
     status: "aberto",
     descricao: "Aquisição unificada de 2 (dois) notebooks (Intel i5 ou superior, 8GB RAM, SSD 512GB, bateria ≥ 6h) e dos componentes de um sistema de energia solar isolado: 6 painéis fotovoltaicos de 380W, 12 baterias de 150Ah, 120 m de cabo fotovoltaico 6 mm² (preto e vermelho), 24 conectores MC4, 6 controladores de carga, 24 mini disjuntores bipolares 63A e 6 inversores 12V/800W. Garantia mínima de 6 meses. Entrega no porto de Santo Antônio do Içá – AM. Fornecedor: pessoa jurídica com ao menos 1 contrato de fornecimento similar nos últimos 2 anos. Enviar Anexo I (Formulário de Cotação), Anexos II e III (Declarações sobre Trabalho Forçado) e comprovantes de experiência para Institutongutapatikuna@gmail.com com assunto: \"Cotação 006/2026 – [Nome da empresa]\".",
     temFormulario: false,
     emailAssunto: "Cotação 006/2026 – [Nome da empresa]",
-    notaPublicacao: "📢 Processo republicado em 04/11/2026 com aquisição unificada de notebooks e kits solares. Esta publicação substitui integralmente a anterior. Prazo para apresentação de cotações: 11/11/2026 às 23h59 (Horário do Amazonas).",
+    notaPublicacao: "📢 ADENDO Nº 1, emitido em 11/11/2026: o prazo para apresentação de cotações fica prorrogado para 26/11/2026 às 23h59 (Horário do Amazonas). As demais condições do documento permanecem inalteradas. Processo republicado em 04/11/2026 com aquisição unificada de notebooks e kits solares, substituindo integralmente a publicação anterior.",
     linkTdr: "https://drive.google.com/file/d/1EG4TmkKEeNhr1ZSBnATDefMTPevSu_sI/view?usp=sharing",
     labelLinkTdr: "Ver Solicitação",
     documentos: [
       { url: "https://docs.google.com/document/d/1N7fA0IhWzrPpSh0lgC_8Ga9xoc8aYWj-/edit?usp=sharing", label: "Formulário de Cotação" },
+    ],
+    adendos: [
+      { url: "https://drive.google.com/file/d/1OI6JEirNWrl9beUyhLiAVv4tGd-BGQBj/view?usp=sharing", label: "Adendo Nº 1" },
     ],
   },
   {
