@@ -99,7 +99,7 @@ const OPORTUNIDADES: Oportunidade[] = [
       { url: "https://docs.google.com/document/d/1N7fA0IhWzrPpSh0lgC_8Ga9xoc8aYWj-/edit?usp=sharing", label: "Formulário de Cotação" },
     ],
     adendos: [
-      { url: "https://drive.google.com/file/d/1OI6JEirNWrl9beUyhLiAVv4tGd-BGQBj/view?usp=sharing", label: "Adendo Nº 1" },
+      { url: "https://drive.google.com/file/d/11Ix_x9D3-6vhg5N-C3QnoFxmZ07bZrtc/view?usp=sharing", label: "Adendo Nº 1" },
     ],
   },
   {
